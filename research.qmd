@@ -44,6 +44,36 @@ subtitle: "Exploration Through Research & Analysis"
 
 ---
 
+### Multimodal Analysis: Thematic and Emotional Framing in the News
+
+[MIXED-METHODS / SOCIOLOGICAL RESEARCH / 2026]{.project-label}
+
+**Research Question:** How does the thematic and emotional framing of immigration news articles from The Guardian relate to the visual prominence of people in accompanying photographs?
+
+**Approach:** Analyzed 87 paired Guardian articles and images using text analysis, sentiment analysis, topic modeling, and visual analysis techniques. Examined article sentiment, thematic patterns, image brightness, and facial prominence to investigate relationships between textual and visual framing.
+
+**Results:** Findings revealed that articles with more positive sentiment tended to feature greater facial prominence, while images associated with immigration policy and government had larger detected faces on average. These results suggest a relationship between emotional framing and visual representation in immigration news coverage.
+
+<section id="Research Poster">
+    <h2>Research Poster</h2>
+
+<iframe
+    src="assets/immigration-news.html"
+    width="100%"
+    height="2200px"
+    style="border: none; display: block;"
+    title="Thematic and Emotional Framing of Immigration in the News">
+</iframe>
+
+    <p>
+        <a href="assets/immigration-news.html" download>
+            Download My Project (PDF)
+        </a>
+    </p>
+</section>
+
+---
+
 ### Text Analysis: Examining Trump's 2019 Tweets to Understand Immigration Framing
 
 [QUALITATIVE / SOCIOLOGICAL RESEARCH / 2026]{.project-label}
