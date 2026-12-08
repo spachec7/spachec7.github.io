@@ -131,7 +131,7 @@ How does the thematic and emotional framing of immigration news articles from Th
 ### Data Collection
 
 - **Source:** VisualNews dataset
-- **Original Dataset:** 125,974 News Article-Image records across four major news sources
+- **Original Dataset:** 125,974 News Article-Image records across four major news sources from 2010 to 2020
 - **Initial Guardian Sample:** 583 Immigration-related Articles from The Guardian identified through keyword filtering. Representative keyword examples include "immigration," "migrant," "asylum," "deportation," and "undocumented."
 - **Sampling**: 100 Randomly Selected Articles
 - **Valid Article-Image Pairs:** 95
